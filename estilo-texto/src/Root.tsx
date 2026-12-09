@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { DURACAO_SEG, EstiloTexto } from "./Composition";
 import { RotaSalario, SALARIO_2000, DURACAO_SALARIO } from "./rota/RotaSalario";
 import { Rota01, DURACAO as DURACAO_R01 } from "./rota01/Rota01";
+import { Rota02, DURACAO as DURACAO_R02 } from "./rota02/Rota02";
 import { Connect01, DURACAO as DURACAO_C01 } from "./connect01/Connect01";
 
 export const RemotionRoot: React.FC = () => {
@@ -36,6 +37,15 @@ export const RemotionRoot: React.FC = () => {
         id="Rota01"
         component={Rota01}
         durationInFrames={Math.round(DURACAO_R01 * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ preview: true }}
+      />
+      <Composition
+        id="Rota02"
+        component={Rota02}
+        durationInFrames={Math.round(DURACAO_R02 * 30)}
         fps={30}
         width={1080}
         height={1920}

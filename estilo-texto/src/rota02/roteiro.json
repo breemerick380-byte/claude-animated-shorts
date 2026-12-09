@@ -1,0 +1,18 @@
+{
+ "_ajuda": "Cada frase aparece sozinha no topo. Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Te pediram Pix pra entrar no Desenrola 3.0?|três_ponto_zero? Para tudo."},
+  {"cena": "c2", "t": "Mais de 84_milhões|oitenta_e_quatro_milhões de brasileiros estão com o nome sujo."},
+  {"cena": "c2", "t": "E os golpistas sabem disso."},
+  {"cena": "c3", "t": "Olha a Maria. Ela tá negativada e recebe essa mensagem."},
+  {"cena": "c3", "t": "Paga R$_49,90|quarenta_e_nove_e_noventa pra garantir a vaga."},
+  {"cena": "c3", "t": "Só que a vaga não existe. E o dinheiro some."},
+  {"cena": "c4", "t": "Presta atenção em três coisas."},
+  {"cena": "c4", "t": "1.|Um: o programa ainda não abriu pra você negociar."},
+  {"cena": "c4", "t": "2.|Dois: não existe inscrição paga. Ninguém garante vaga."},
+  {"cena": "c4", "t": "3.|Três: só confie no site oficial do governo, o gov.br.|gov_ponto_br."},
+  {"cena": "c5", "t": "Pediu Pix? Pediu taxa? Pediu senha? É golpe."},
+  {"cena": "c6", "t": "Manda esse vídeo pra quem tá negativado. Pode salvar alguém."},
+  {"cena": "c6", "t": "E segue a Rota Próspera pra saber quando o programa abrir de verdade."}
+ ]
+}
