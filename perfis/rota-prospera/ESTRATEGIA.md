@@ -18,6 +18,22 @@
 - Dado forte do momento: o Brasil chegou a **84,6 milhões de inadimplentes em outubro/2026** (Serasa),
   e 48% dos endividados ganham até 1 salário mínimo. Esse é exatamente o público.
 
+## Regra: os 7 primeiros vídeos só ajudam, sem vender nada
+
+A ideia é ganhar confiança primeiro e vender depois. As chamadas finais desses 7 vídeos são só **salva, manda pra alguém, segue ou comenta**. Não tem link, produto nem "comenta X que te mando".
+
+| # | Pilar | Vídeo | Roteiro |
+|---|---|---|---|
+| 01 | Dinheiro | Organizando um salário de R$ 2.000 (lista, sem voz) | pronto |
+| 02 | Dinheiro | Desenrola 3.0: não caia nesse golpe | pronto |
+| 03 | Família | Casal que briga por dinheiro: 3 combinados | pronto |
+| 04 | Mente | "Você não gasta porque falta dinheiro, gasta pra aliviar o dia" e a regra das 24 h | a fazer |
+| 05 | Dinheiro | "Quer sobrar dinheiro? Paga você primeiro" (separar a reserva no dia do pagamento) | a fazer |
+| 06 | Família | Ensinar dinheiro pro filho com 3 potes: gastar, guardar e ajudar | a fazer |
+| 07 | Dinheiro | Organizando um salário de R$ 1.500 (série do 01) | a fazer |
+
+A venda começa no vídeo 08, quando a gente decidir o que vender.
+
 ## Pesquisa vidIQ (09/12/2026), vídeos que bombaram de set a dez/2026
 
 **1. Assunto quente: renegociação de dívidas (Desenrola 3.0 / mutirão).**
