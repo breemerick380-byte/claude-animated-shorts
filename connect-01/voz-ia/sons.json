@@ -1,0 +1,156 @@
+{
+ "duracao": 56.56,
+ "sons": [
+  {
+   "arq": "impacto.wav",
+   "t": 0,
+   "vol": 0.6
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 4.5,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 15.74,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 23.419999999999998,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 30.14,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 45.36,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 50.8,
+   "vol": 0.55
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 1.65,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 7.55,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 10.85,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 13.93,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 17.73,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 19.87,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 21.39,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 25.43,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 27.45,
+   "vol": 0.3
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 48.11000000000001,
+   "vol": 0.3
+  },
+  {
+   "arq": "carimbo.wav",
+   "t": 3.16,
+   "vol": 0.65
+  },
+  {
+   "arq": "pop.wav",
+   "t": 10.18,
+   "vol": 0.7
+  },
+  {
+   "arq": "pop.wav",
+   "t": 10.65,
+   "vol": 0.7
+  },
+  {
+   "arq": "risco.wav",
+   "t": 15.16,
+   "vol": 0.8
+  },
+  {
+   "arq": "pop.wav",
+   "t": 18.77,
+   "vol": 0.7
+  },
+  {
+   "arq": "tiquetaque.wav",
+   "t": 20.02,
+   "vol": 0.6,
+   "dur": 1.5199999999999996
+  },
+  {
+   "arq": "pop.wav",
+   "t": 22.229999999999997,
+   "vol": 0.7
+  },
+  {
+   "arq": "plim.wav",
+   "t": 31.81,
+   "vol": 0.6
+  },
+  {
+   "arq": "plim.wav",
+   "t": 37.63,
+   "vol": 0.6
+  },
+  {
+   "arq": "plim.wav",
+   "t": 41.51,
+   "vol": 0.6
+  },
+  {
+   "arq": "pop.wav",
+   "t": 47.44,
+   "vol": 0.7
+  },
+  {
+   "arq": "plim.wav",
+   "t": 49.56,
+   "vol": 0.7
+  },
+  {
+   "arq": "impacto.wav",
+   "t": 53.44,
+   "vol": 0.6
+  }
+ ]
+}

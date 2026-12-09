@@ -23,7 +23,7 @@ const C = {
 };
 const FONTE = "Inter, sans-serif";
 const RODAPE = "História ilustrativa · connectcursos.com.br";
-export const AUDIO = "connect01-voz-real.wav";
+export const AUDIO = "connect01-voz-ia.wav";
 
 import {
   ANTES,
