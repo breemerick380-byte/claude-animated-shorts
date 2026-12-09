@@ -18,6 +18,39 @@
 - Dado forte do momento: o Brasil chegou a **84,6 milhões de inadimplentes em outubro/2026** (Serasa),
   e 48% dos endividados ganham até 1 salário mínimo. Esse é exatamente o público.
 
+## Pesquisa vidIQ (09/12/2026), vídeos que bombaram de set a dez/2026
+
+**1. Assunto quente: renegociação de dívidas (Desenrola 3.0 / mutirão).**
+Vários vídeos passaram de 1 a 4 milhões de views: @advmamed (2,1 mi), @larissa.brandao.adv (1,9 mi), @israelmachadoadv (4,4 mi), @falecomrian (1,8 mi).
+Ganchos: "É OFICIAL…", "SE VOCÊ TEM DÍVIDA COM UM DESSES BANCOS, CUIDADO!", "NÃO PAGA SUAS DÍVIDAS AGORA".
+Cuidado: o programa ainda não abriu para o devedor negociar. As datas mudam, então só usar dados confirmados e nunca prometer "nome limpo garantido".
+
+**2. "Organizando um salário de R$ X" (lista na tela).**
+Esse formato faz conta pequena explodir:
+- @felipperasera, com 14 mil seguidores, fez 975 mil views;
+- @angelajuliacamargo, com 30 mil seguidores, fez 922 mil;
+- @ls.advogado fez 1,2 mi.
+
+A lista fica parada na tela, com música, sem precisar falar e em loop: a pessoa volta para ler e o vídeo conta mais tempo assistido. A chamada final é "Será que dá? Comenta aí" ou "Salva pra fazer no próximo pagamento".
+**Esse formato é o mais fácil para nós e o melhor para conta nova.**
+
+**3. Animação explicando um método simples.**
+- @marlonmendes.me, com 7 mil seguidores, fez 523 mil views ("Como controlar gastos? NÃO COMECE CORTANDO").
+- @gryn.red fez 229 mil e @dicasdobruce fez 1,1 mi.
+
+O nosso texto animado com voz se encaixa aqui.
+
+**4. Família e casal.**
+O que bomba são esquetes de humor com casal real, que a gente não grava. O que dá para usar é a frase de contraste em texto: "Se o casal ganha R$ 4.000 e não guarda nada, o problema não é o salário" (91 mil views numa conta de 2 mil seguidores).
+
+**Ganchos que se repetem:**
+- alerta (CUIDADO / ATENÇÃO / "precisa desativar isso agora");
+- contra a intuição ("não comece cortando", "o problema não é o salário");
+- pergunta de desejo ("Quer sobrar dinheiro no fim do mês?");
+- valor exato em reais.
+
+**Chamadas que se repetem:** "Salva pra…", "Comenta QUERO", "Será que dá? Deixa nos comentários".
+
 ## Os 3 pilares (dividem a semana)
 1. **Dinheiro (50%)** — sair das dívidas, organizar o salário, cartão, reserva, negociar.
 2. **Mente (25%)** — compra por impulso, ansiedade com dinheiro, hábitos, vergonha de falar de dívida.
