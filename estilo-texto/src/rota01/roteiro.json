@@ -1,0 +1,23 @@
+{
+ "_ajuda": "Cada frase aparece sozinha no topo. Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Se o seu salário acaba antes do dia 10|dez… presta atenção."},
+  {"cena": "c2", "t": "O problema quase nunca é quanto você ganha."},
+  {"cena": "c2", "t": "É a ordem em que você gasta."},
+  {"cena": "c3", "t": "Olha o João. Ganha R$_2.000|dois_mil_reais por mês."},
+  {"cena": "c3", "t": "O dinheiro cai na conta… e ele vai pagando o que aparece."},
+  {"cena": "c3", "t": "Um lanche, um aplicativo, uma parcela aqui, outra ali."},
+  {"cena": "c3", "t": "Dia 10?|dez? Zerado. E o mês ainda tem 20|vinte dias."},
+  {"cena": "c4", "t": "Agora, o mesmo salário… com um plano."},
+  {"cena": "c4", "t": "Moradia, R$_700.|setecentos. Mercado, R$_500.|quinhentos."},
+  {"cena": "c4", "t": "Luz, água e internet, R$_250.|duzentos_e_cinquenta."},
+  {"cena": "c4", "t": "Transporte, R$_200.|duzentos. Parcela da dívida, R$_150.|cento_e_cinquenta. Lazer, R$_100.|cem."},
+  {"cena": "c5", "t": "E o mais importante: R$_100|cem_reais de reserva."},
+  {"cena": "c5", "t": "Separados no dia em que o salário cai. Antes de tudo."},
+  {"cena": "c6", "t": "Parece pouco? Em um ano, são R$_1.200.|mil_e_duzentos_reais."},
+  {"cena": "c6", "t": "É a geladeira que quebrou… paga sem empréstimo."},
+  {"cena": "c7", "t": "Mesmo salário. Só mudou a ordem."},
+  {"cena": "c8", "t": "E você? Quanto sobra do seu salário no fim do mês? Escreve aqui embaixo."},
+  {"cena": "c8", "t": "E salva esse vídeo pra montar o seu no próximo pagamento."}
+ ]
+}
