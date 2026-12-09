@@ -1,5 +1,6 @@
 import { Composition } from "remotion";
 import { DURACAO_SEG, EstiloTexto } from "./Composition";
+import { RotaSalario, SALARIO_2000, DURACAO_SALARIO } from "./rota/RotaSalario";
 import { Connect01, DURACAO as DURACAO_C01 } from "./connect01/Connect01";
 
 export const RemotionRoot: React.FC = () => {
@@ -20,6 +21,15 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="RotaSalario2000"
+        component={RotaSalario}
+        durationInFrames={DURACAO_SALARIO * 30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ ...SALARIO_2000, preview: true }}
       />
     </>
   );
