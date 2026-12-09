@@ -52,7 +52,7 @@ const FRASES: Frase[] = [
   { id: "d4", h: "VENDA *PERDIDA*", v: { tipo: "preco", valor: "R$ 1.799" } },
   { id: "p1", h: "NO WHATSAPP,/*PIOR AINDA*" },
   { id: "p2", h: "O CLIENTE/PERGUNTA...", v: { tipo: "balao", texto: "quanto custa?", lado: "esq" } },
-  { id: "p3", h: "VOCÊ DEMORA/PRA *RESPONDER*", v: { tipo: "relogio" } },
+  { id: "p3", h: "ELE DEMORA/PRA *RESPONDER*", v: { tipo: "relogio" } },
   { id: "p4", h: "E ELE COMPRA NO/*CONCORRENTE*", v: { tipo: "balao", texto: "deixa, já comprei em outro lugar", lado: "esq" } },
   { id: "v1", h: "ATÉ QUE ELE/*ENTENDEU*" },
   { id: "v2", h: "O PROBLEMA/NUNCA FOI/O *PRODUTO*" },
@@ -83,7 +83,7 @@ const FRASES: Frase[] = [
     },
   },
   { id: "r2", h: "=", v: "=" },
-  { id: "c1", h: "QUER ISSO NA/SUA *LOJA*?", v: { tipo: "comenta" } },
+  { id: "c1", h: "QUER FAZER ISSO/NA SUA *LOJA*?", v: { tipo: "comenta" } },
   { id: "c2", h: "=", v: "=" },
 ];
 
@@ -305,7 +305,7 @@ const Carimbo: React.FC<{ texto: string }> = ({ texto }) => {
           fontWeight: 900,
           fontFamily: FONTE,
           color: C.branco,
-          opacity: x * 0.35,
+          opacity: 0,
           transform: `scale(${1.6 - x * 0.6})`,
           textShadow: "0 0 30px #000",
         }}
