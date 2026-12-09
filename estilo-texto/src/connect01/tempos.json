@@ -1,110 +1,110 @@
 {
- "duracao": 69.88,
+ "duracao": 64.09,
  "frases": [
   {
    "id": "g1",
-   "inicio": 0.3,
-   "fim": 3.14
+   "inicio": 0.0,
+   "fim": 2.34
   },
   {
    "id": "g2",
-   "inicio": 3.34,
-   "fim": 4.94
+   "inicio": 2.34,
+   "fim": 3.6
   },
   {
    "id": "g3",
-   "inicio": 5.14,
-   "fim": 6.51
+   "inicio": 4.12,
+   "fim": 4.96
   },
   {
    "id": "d1",
-   "inicio": 7.06,
-   "fim": 10.36
+   "inicio": 5.58,
+   "fim": 8.4
   },
   {
    "id": "d2",
-   "inicio": 10.56,
-   "fim": 14.28
+   "inicio": 8.64,
+   "fim": 11.52
   },
   {
    "id": "d3",
-   "inicio": 14.48,
-   "fim": 17.18
+   "inicio": 11.86,
+   "fim": 14.94
   },
   {
    "id": "d4",
-   "inicio": 17.38,
-   "fim": 18.68
+   "inicio": 15.44,
+   "fim": 16.72
   },
   {
    "id": "p1",
-   "inicio": 19.23,
-   "fim": 21.26
+   "inicio": 17.74,
+   "fim": 19.24
   },
   {
    "id": "p2",
-   "inicio": 21.46,
-   "fim": 24.16
+   "inicio": 19.94,
+   "fim": 21.54
   },
   {
    "id": "p3",
-   "inicio": 24.36,
-   "fim": 26.47
+   "inicio": 22.34,
+   "fim": 23.72
   },
   {
    "id": "p4",
-   "inicio": 26.67,
-   "fim": 29.15
+   "inicio": 24.16,
+   "fim": 25.74
   },
   {
    "id": "v1",
-   "inicio": 29.7,
-   "fim": 31.2
+   "inicio": 26.82,
+   "fim": 28.12
   },
   {
    "id": "v2",
-   "inicio": 31.4,
-   "fim": 33.57
+   "inicio": 29.08,
+   "fim": 31.34
   },
   {
    "id": "v3",
-   "inicio": 33.77,
-   "fim": 36.22
+   "inicio": 31.68,
+   "fim": 33.5
   },
   {
    "id": "s1",
-   "inicio": 36.77,
-   "fim": 43.03
+   "inicio": 34.06,
+   "fim": 39.42
   },
   {
    "id": "s2",
-   "inicio": 43.23,
-   "fim": 48.56
+   "inicio": 39.96,
+   "fim": 44.58
   },
   {
    "id": "s3",
-   "inicio": 48.76,
-   "fim": 54.9
+   "inicio": 44.72,
+   "fim": 50.3
   },
   {
    "id": "r1",
-   "inicio": 55.45,
-   "fim": 59.01
+   "inicio": 51.44,
+   "fim": 54.14
   },
   {
    "id": "r2",
-   "inicio": 59.21,
-   "fim": 63.11
+   "inicio": 54.52,
+   "fim": 57.6
   },
   {
    "id": "c1",
-   "inicio": 63.66,
-   "fim": 65.66
+   "inicio": 57.6,
+   "fim": 59.32
   },
   {
    "id": "c2",
-   "inicio": 65.86,
-   "fim": 69.08
+   "inicio": 59.94,
+   "fim": 62.76
   }
  ]
 }
