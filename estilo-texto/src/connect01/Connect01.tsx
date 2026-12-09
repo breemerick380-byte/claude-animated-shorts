@@ -49,7 +49,7 @@ const FRASES: Frase[] = [
   { id: "d1", h: "IMAGINA O *CARLOS*", v: { tipo: "celular" } },
   { id: "d2", h: "ESCOLHE O APARELHO/E SE *APAIXONA*", v: { tipo: "celular", coracao: true } },
   { id: "d3", h: "NA HORA/DE *PAGAR*...", v: { tipo: "balao", texto: "tô com o nome sujo...", lado: "esq" } },
-  { id: "d4", h: "VENDA *PERDIDA*", v: { tipo: "preco", valor: "R$ 2.499" } },
+  { id: "d4", h: "VENDA *PERDIDA*", v: { tipo: "preco", valor: "R$ 1.799" } },
   { id: "p1", h: "NO WHATSAPP,/*PIOR AINDA*" },
   { id: "p2", h: "O CLIENTE/PERGUNTA...", v: { tipo: "balao", texto: "quanto custa?", lado: "esq" } },
   { id: "p3", h: "VOCÊ DEMORA/PRA *RESPONDER*", v: { tipo: "relogio" } },
