@@ -1,3 +1,5 @@
 # Vídeos de referência de terceiros ficam só na máquina, não vão para o GitHub
 referencias/*.mp4
 referencias/*.mov
+# Local secrets written by `elevenlabs onboard`
+/.env
