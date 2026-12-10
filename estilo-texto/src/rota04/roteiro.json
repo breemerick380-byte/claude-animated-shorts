@@ -1,0 +1,15 @@
+{
+ "_ajuda": "Cada frase aparece sozinha no topo. Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Você não gasta porque falta dinheiro. Você gasta pra aliviar o dia."},
+  {"cena": "c2", "t": "Olha o Lucas. Dia pesado no trabalho. Chega em casa cansado e abre o celular."},
+  {"cena": "c2", "t": "Um tênis em promoção. Comprar. Na hora, alívio."},
+  {"cena": "c2", "t": "Três dias depois, chega a fatura. E vem a culpa."},
+  {"cena": "c3", "t": "A compra virou um remédio rápido pro dia ruim. Só que a conta fica."},
+  {"cena": "c4", "t": "A saída é simples: a regra das 24|vinte_e_quatro horas."},
+  {"cena": "c4", "t": "Viu e quis? Coloca no carrinho e espera um dia inteiro."},
+  {"cena": "c4", "t": "Se amanhã ainda fizer sentido, compra. Muitas vezes, a vontade passa sozinha."},
+  {"cena": "c5", "t": "E o tênis de R$_199?|cento_e_noventa_e_nove_reais? Virou R$_199|cento_e_noventa_e_nove_reais guardados."},
+  {"cena": "c6", "t": "Comenta 24|vinte_e_quatro se você vai testar essa semana. E salva pra lembrar na próxima vontade."}
+ ]
+}

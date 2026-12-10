@@ -1,0 +1,117 @@
+{
+ "duracao": 43.6,
+ "sons": [
+  {
+   "arq": "impacto.wav",
+   "t": 0.05,
+   "vol": 0.4
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 4.65,
+   "vol": 0.45
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 17.27,
+   "vol": 0.45
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 21.189999999999998,
+   "vol": 0.45
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 32.73,
+   "vol": 0.45
+  },
+  {
+   "arq": "whoosh.wav",
+   "t": 37.51,
+   "vol": 0.45
+  },
+  {
+   "arq": "pop.wav",
+   "t": 3.28,
+   "vol": 0.5
+  },
+  {
+   "arq": "pop.wav",
+   "t": 9.180000000000001,
+   "vol": 0.5
+  },
+  {
+   "arq": "plim.wav",
+   "t": 11.340000000000002,
+   "vol": 0.55
+  },
+  {
+   "arq": "tiquetaque.wav",
+   "t": 13.760000000000002,
+   "vol": 0.4,
+   "dur": 1
+  },
+  {
+   "arq": "impacto.wav",
+   "t": 15.42,
+   "vol": 0.5
+  },
+  {
+   "arq": "pop.wav",
+   "t": 17.52,
+   "vol": 0.5
+  },
+  {
+   "arq": "pop.wav",
+   "t": 18.16,
+   "vol": 0.5
+  },
+  {
+   "arq": "carimbo.wav",
+   "t": 20.34,
+   "vol": 0.5
+  },
+  {
+   "arq": "pop.wav",
+   "t": 25.88,
+   "vol": 0.5
+  },
+  {
+   "arq": "tiquetaque.wav",
+   "t": 26.5,
+   "vol": 0.45,
+   "dur": 1.6
+  },
+  {
+   "arq": "pop.wav",
+   "t": 28.939999999999998,
+   "vol": 0.5
+  },
+  {
+   "arq": "plim.wav",
+   "t": 31.2,
+   "vol": 0.55
+  },
+  {
+   "arq": "risco.wav",
+   "t": 32.980000000000004,
+   "vol": 0.4
+  },
+  {
+   "arq": "plim.wav",
+   "t": 34.220000000000006,
+   "vol": 0.6
+  },
+  {
+   "arq": "pop.wav",
+   "t": 37.56,
+   "vol": 0.5
+  },
+  {
+   "arq": "plim.wav",
+   "t": 40.660000000000004,
+   "vol": 0.6
+  }
+ ]
+}
