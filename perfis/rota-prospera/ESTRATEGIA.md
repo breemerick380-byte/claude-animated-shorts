@@ -18,6 +18,43 @@
 - Dado forte do momento: o Brasil chegou a **84,6 milhões de inadimplentes em outubro/2026** (Serasa),
   e 48% dos endividados ganham até 1 salário mínimo. Esse é exatamente o público.
 
+## REGRA FIXA (pedido do dono, 10/12/2026)
+
+1. **Minerar sempre.** Antes de cada leva de vídeos, pesquisar no vidIQ o que está bombando no nicho: vídeos que passaram muito da média do criador (`vidiq_instagram_tiktok_outlier_search`), por assunto, gancho e formato. Cada pesquisa custa 5 créditos. Anotar os achados aqui embaixo.
+2. **Variar sempre.** Nunca repetir o estilo visual do vídeo anterior. Alternar pelo banco de estilos abaixo e marcar na tabela "Vídeos feitos" qual estilo cada um usou.
+3. Os 7 primeiros vídeos não vendem nada (ver regra abaixo).
+
+### Banco de estilos (o que dá para fazer em código, sem filmar)
+
+| # | Estilo | Inspiração / prova no nicho | Já feito em |
+|---|---|---|---|
+| A | **Escuro com grade 3D + bonequinho + texto que acende com a voz** | referência 1 (Reel dos 100 mil) | 01, 02, 03, 04 |
+| B | **Editorial branco**: papel com grade, letra grossa preta e vermelha com borrão, fichas técnicas, caixinhas riscadas, carimbos | referência 2 (Reel "skill diretor") | 05 |
+| C | **Minimalista preto**: ícones brancos simples, cartões com números, voz grave e calma ("R$ 10 mil parecem longe. São só R$ 27 por dia") | @mentedagrandeza_ 242 mil (264x) | — |
+| D | **Gráfico animado**: barras e curvas crescendo, ex.: juros compostos, "por que sua vida muda depois dos 300 mil" | @juroqueesimples 112 mil (221x) | — |
+| E | **Personagens 2D em lista** ("6 coisas que o banco não pode fazer"), fundo de grade azul, personagens contracenando | @caioesteves.adv 1,7 mi (1279x) | — |
+| F | **Fábula animada**: história metafórica ("Existe um lugar onde as pessoas crescem conforme o que têm…") | @olucashey 725 mil (141x) | — |
+| G | **Tela dividida com visual "satisfatório"**: bolinha descendo trilho, potes enchendo etc., ao lado da explicação | @eusoufelipecarvalhooficial 779 mil (392x) | — |
+| H | **Desafio / tabela de metas**: infográfico rápido ("Desafio das 52 semanas: comece com R$ 1") | @dinheironoescuro_ 226 mil (130x) | — |
+| I | **Lista em loop com movimento**: "Como juntar R$ 5.000 em 12 meses", lista que a pessoa pausa para ler. Sempre com animação, porque a versão parada foi reprovada | @joselitaeducadorafinanceira 876 mil (10.432x) | — |
+| J | **Preço/contagem com suspense**: "Quanto custa…", relógio contando e som de tensão | @infamio21 (115x) | — |
+
+### Assuntos que estão bombando (pesquisa de 10/12/2026)
+- "Se o casal ganha R$ 4.000 juntos e não guarda nada, o problema não é o salário. É o acordo." Apareceu em 3 contas diferentes, com até 1,6 mi (já usamos no 03).
+- "Plano para deixar seu filho milionário" (2,5 mi): serve para o vídeo 06 (filhos).
+- "Como juntar R$ 5.000 em 12 meses", "Tenha pelo menos R$ 1.000 guardados" e "R$ X por dia".
+- **Desafio das 52 semanas para 2027**: bom para a virada do ano.
+- "Pague-se primeiro" (710 mil): já feito no 05.
+
+### Vídeos feitos
+| # | Tema | Estilo |
+|---|---|---|
+| 01 | Salário de R$ 2.000 (João) | A |
+| 02 | Golpe do Desenrola (Maria) | A |
+| 03 | Casal e os 3 combinados | A |
+| 04 | Regra das 24 horas (Lucas) | A |
+| 05 | Pague você primeiro | B |
+
 ## Regra: os 7 primeiros vídeos só ajudam, sem vender nada
 
 A ideia é ganhar confiança primeiro e vender depois. As chamadas finais desses 7 vídeos são só **salva, manda pra alguém, segue ou comenta**. Não tem link, produto nem "comenta X que te mando".
