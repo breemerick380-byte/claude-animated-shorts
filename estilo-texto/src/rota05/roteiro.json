@@ -1,0 +1,15 @@
+{
+ "_ajuda": "Estilo editorial (papel branco). Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Fala a verdade… quanto sobrou do seu último salário?"},
+  {"cena": "c2", "t": "Zero. Né? E não é porque você ganha pouco."},
+  {"cena": "c3", "t": "É porque você paga todo mundo primeiro. O aluguel, o cartão, o mercado, o delivery… e você fica com o resto."},
+  {"cena": "c3", "t": "Só que o resto nunca sobra."},
+  {"cena": "c4", "t": "Seu jeito, antes: salário, contas, gastos… e se sobrar, guarda."},
+  {"cena": "c4", "t": "Agora: salário, guarda primeiro… e vive com o resto."},
+  {"cena": "c5", "t": "Começa pequeno. 10%.|Dez_por_cento. Ganha R$_2.000?|dois_mil? São R$_200,|duzentos_reais, no dia que o dinheiro cai, numa conta separada."},
+  {"cena": "c5", "t": "Em um ano? R$_2.400.|Dois_mil_e_quatrocentos_reais."},
+  {"cena": "c6", "t": "Vai sentir falta? Na primeira semana. Depois, nem lembra."},
+  {"cena": "c7", "t": "Comenta GUARDEI|guardei se você começa nesse salário. E salva pra não esquecer."}
+ ]
+}
