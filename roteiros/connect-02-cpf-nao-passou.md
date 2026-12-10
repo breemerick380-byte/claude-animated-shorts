@@ -7,18 +7,18 @@
 **Duração:** ~40 segundos.
 **Visual:** quarto escuro com luz vermelha, monitor inclinado; na tela roda a animação nas cores da Connect (preto, vermelho neon #E10600, branco). O CELULAR NOVO é o personagem principal do começo ao fim. Logo da Connect no final.
 
-**Frase fixa em cima:** MARABÁ: CELULAR NOVO ATÉ PRA NEGATIVADO
+**Frase fixa em cima:** NEGATIVADO? CELULAR COM R$ 100 DE ENTRADA
 **Rodapé pequeno:** Sujeito a análise.
 
-## Narração (copiar e colar no ElevenLabs)
+## Narração (copiar e colar no ElevenLabs, voz Will)
 
-Você é de Marabá e quer trocar de celular? Aquele celular novo… com câmera boa pra tirar foto dos seus filhos, bateria que aguenta o dia inteiro, WhatsApp que não trava. Mas aí vem o problema: você tá negativado. Entra na loja, escolhe o aparelho… e na hora do crediário escuta: "seu CPF não passou". E volta pra casa com o mesmo celular trincado. Na Connect, você sai com o celular que você quer. É só cem reais de entrada… e o resto a gente parcela no boleto em até dezoito vezes. Até pra negativado. Escolheu o modelo? Então ele é seu. Clique no link e saiba mais.
+Você é de Marabá? Quer trocar de celular… mas tá negativado? Aqui na Connect é só CEM REAIS de entrada. Isso mesmo: cem reais de entrada e você já leva o seu celular novo. O resto a gente parcela no boleto em até DEZOITO vezes. Até pra negativado. Sabe aquele "seu CPF não passou" que você já ouviu em outra loja? Aqui na Connect não é assim. Câmera boa, bateria que aguenta o dia todo, WhatsApp que não trava… escolhe o modelo, dá os cem reais de entrada e sai usando. Cem reais de entrada. Dezoito vezes no boleto. Até pra negativado. Clique no link e saiba mais.
 
 ## O que aparece na tela do monitor
-1. Celular novo girando, brilhando, chegando perto da câmera.
-2. Em volta dele, uma por uma: 📷 câmera boa · 🔋 bateria o dia todo · 💬 WhatsApp sem travar.
-3. O celular novo some e aparece o selo vermelho "NEGATIVADO".
-4. Tela de sistema de loja: "CPF: REPROVADO ✕". Volta o celular velho, trincado e piscando.
-5. Virada: tela vermelha, logo da Connect, o celular novo volta, maior.
-6. Etiqueta de preço pendurada nele: "R$ 100 DE ENTRADA" → "18X NO BOLETO" → carimbo "ATÉ PRA NEGATIVADO ✓".
-7. "ESCOLHEU? É SEU." → botão "CLIQUE NO LINK E SAIBA MAIS" pulsando + logo Connect.
+1. "MARABÁ?" batendo + celular velho trincado.
+2. Carimbo vermelho "NEGATIVADO?".
+3. Logo Connect + "R$ 100 DE ENTRADA" GIGANTE (fica na tela até o fim, num cantinho).
+4. Celular novo girando + "18X NO BOLETO" + carimbo verde "ATÉ PRA NEGATIVADO ✓".
+5. "CPF NÃO PASSOU ✕" riscado → "NA CONNECT, PASSA".
+6. Ícones em volta do celular novo: câmera, bateria, WhatsApp.
+7. Repete a oferta: R$ 100 · 18X · NEGATIVADO ✓ → botão "CLIQUE NO LINK E SAIBA MAIS" pulsando + logo Connect.
