@@ -8,6 +8,7 @@ import { Rota04, DURACAO as DURACAO_R04 } from "./rota04/Rota04";
 import { Rota05, DURACAO as DURACAO_R05 } from "./rota05/Rota05";
 import { Rota06, DURACAO as DURACAO_R06 } from "./rota06/Rota06";
 import { Rota07, DURACAO as DURACAO_R07 } from "./rota07/Rota07";
+import { Connect02, DURACAO as DURACAO_C02 } from "./connect02/Connect02";
 import { Connect01, DURACAO as DURACAO_C01 } from "./connect01/Connect01";
 
 export const RemotionRoot: React.FC = () => {
@@ -96,6 +97,15 @@ export const RemotionRoot: React.FC = () => {
         id="Rota07"
         component={Rota07}
         durationInFrames={Math.round(DURACAO_R07 * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ preview: true }}
+      />
+      <Composition
+        id="Connect02"
+        component={Connect02}
+        durationInFrames={Math.round(DURACAO_C02 * 30)}
         fps={30}
         width={1080}
         height={1920}
