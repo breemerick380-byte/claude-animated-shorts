@@ -48,6 +48,12 @@
 - **Desafio das 52 semanas para 2027**: bom para a virada do ano.
 - "Pague-se primeiro" (710 mil): já feito no 05.
 
+### Estilo K (referência 3, 10/12): animação passando num monitor filmado
+Reel do @jota.videos ("POV: Talvez o Claude roube meu emprego…", propaganda da Black do iFood, 34 s).
+- O "truque": uma animação (celular flutuando, letras que batem, "65%", selo) roda na tela de um **monitor filmado num quarto escuro com luz vermelha**, com teclado e mouse desfocados na frente. A câmera mexe de leve. Parece "bastidor", não propaganda.
+- A legenda fixa em cima é um meme (POV). A narração é rápida, tipo locutor de oferta. No fim aparece a marca.
+- Como usar: (1) fazer em código um quarto escuro com monitor em perspectiva e a nossa animação dentro, ou (2) você filmar o seu monitor rodando o nosso vídeo.
+
 ### Vídeos feitos
 | # | Tema | Estilo |
 |---|---|---|
