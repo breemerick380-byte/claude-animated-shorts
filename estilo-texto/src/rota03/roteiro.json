@@ -1,0 +1,17 @@
+{
+ "_ajuda": "Cada frase aparece sozinha no topo. Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Se vocês brigam por dinheiro em casa… presta atenção."},
+  {"cena": "c2", "t": "Casal que briga por dinheiro quase nunca tem problema de dinheiro."},
+  {"cena": "c2", "t": "Tem problema de combinado."},
+  {"cena": "c3", "t": "Olha a Ana e o Pedro. Todo fim de mês, a mesma briga."},
+  {"cena": "c3", "t": "Quem gastou? Cadê o dinheiro? Por que você comprou isso?"},
+  {"cena": "c4", "t": "Faz esses três combinados."},
+  {"cena": "c4", "t": "1.|Um: 15|quinze minutos por mês só pra falar das contas. Sem briga, com papel na mão."},
+  {"cena": "c4", "t": "2.|Dois: cada um tem um valor pra gastar sem dar satisfação. Nem que seja R$_50.|cinquenta_reais."},
+  {"cena": "c4", "t": "3.|Três: um sonho dos dois. Uma meta só, com nome e valor."},
+  {"cena": "c5", "t": "Dinheiro guardado junto une mais do que dinheiro gasto escondido."},
+  {"cena": "c6", "t": "Manda esse vídeo pro seu amor e marca o dia da conversa."},
+  {"cena": "c6", "t": "E segue a Rota Próspera pra cuidar do dinheiro da família."}
+ ]
+}
