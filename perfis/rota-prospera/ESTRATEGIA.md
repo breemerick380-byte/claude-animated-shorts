@@ -23,6 +23,8 @@
 1. **Minerar sempre.** Antes de cada leva de vídeos, pesquisar no vidIQ o que está bombando no nicho: vídeos que passaram muito da média do criador (`vidiq_instagram_tiktok_outlier_search`), por assunto, gancho e formato. Cada pesquisa custa 5 créditos. Anotar os achados aqui embaixo.
 2. **Variar sempre.** Nunca repetir o estilo visual do vídeo anterior. Alternar pelo banco de estilos abaixo e marcar na tabela "Vídeos feitos" qual estilo cada um usou.
 3. Os 7 primeiros vídeos não vendem nada (ver regra abaixo).
+4. **Ir na dor, nunca genérico (10/12).** Não é só finanças: entra história de família e de filho (pai que segura o peso calado, não conseguir dar as coisas pro filho, culpa, Natal/13º, briga em casa). O vídeo só para a pessoa se ela se ver nele. Os vídeos futuros vão levar a pessoa a clicar no link, comentar e querer os nossos materiais.
+5. **Vídeos 06 e 07:** sem palavra-chave pra comentar e sem venda. No final a voz manda **clicar no link da bio e pegar o material grátis** (já tem um material grátis lá) e pede pra compartilhar.
 
 ### Banco de estilos (o que dá para fazer em código, sem filmar)
 
@@ -54,6 +56,8 @@
 | 03 | Casal e os 3 combinados | A |
 | 04 | Regra das 24 horas (Lucas) | A |
 | 05 | Pague você primeiro | B |
+| 06 | O pai que faz conta calado (Natal/13º) | C |
+| 07 | "Pai, por que a gente nunca pode?" | E |
 
 ## Regra: os 7 primeiros vídeos só ajudam, sem vender nada
 

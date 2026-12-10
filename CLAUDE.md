@@ -39,5 +39,7 @@ O `SKILL.md` (curta animado em 3D) tem regras próprias (inglês, sem legendas, 
 - Antes de cada leva de vídeos, **pesquisar no vidIQ o que está bombando** no nicho de finanças. Cada pesquisa custa 5 créditos, então avise o custo.
 - **Nunca repetir o estilo visual do vídeo anterior**: alternar pelo banco de estilos e anotar o estilo usado em `perfis/rota-prospera/ESTRATEGIA.md`.
 - Os 7 primeiros vídeos só ajudam, sem vender nada.
+- Conteúdo não é só finanças: família e filhos também, **sempre direto na dor** do público (nada genérico).
+- Vídeos 06 e 07: no final, mandar clicar no link da bio e pegar o material grátis, e pedir pra compartilhar (sem palavra-chave).
 - Voz padrão: **Diego** (vidIQ, voiceId `rpNe0HOx7heUulPiOEaG`). Cada narração custa no mínimo 14 créditos, então não regerar frase solta sem necessidade. Conferir a voz com Whisper "medium" antes de regravar.
 - Peças prontas: `estilo-texto/src/rota/kit.tsx` (estilo A), `estilo-texto/src/rota/editorial.tsx` (estilo B), `perfis/rota-prospera/ferramentas/sincronizar.py` (tempo de cada palavra) e `connect-01/mixar_audio.py` (mistura do som).

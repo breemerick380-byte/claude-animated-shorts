@@ -1,0 +1,12 @@
+{
+ "_ajuda": "Estilo E (personagens 2D, fundo quente). Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "“Pai, por que a gente nunca pode?” Essa frase dói mais que qualquer boleto."},
+  {"cena": "c2", "t": "Você trabalha o mês inteiro… e mesmo assim tem que dizer não pro seu filho. E fica aquela culpa."},
+  {"cena": "c3", "t": "Mas olha o que ele aprende quando você só diz “não tenho dinheiro”: que dinheiro é um monstro. Que sempre falta. Que não tem saída."},
+  {"cena": "c4", "t": "Agora troca a frase. Em vez de “não tenho”, diz: “isso não tá no nosso plano desse mês. Bora fazer um plano pra conseguir?”"},
+  {"cena": "c5", "t": "Pega um pote. Escreve nele o sonho do seu filho. Cada moeda que ele guarda, ele pinta um quadradinho numa folha na geladeira."},
+  {"cena": "c6", "t": "Quando ele conseguir, vai lembrar pra sempre: o sonho veio de um plano. E foi você quem ensinou."},
+  {"cena": "c7", "t": "Tem um material grátis no link da bio pra você começar isso com seu filho. Clica lá e pega. E manda pra um pai ou uma mãe que precisa ouvir isso."}
+ ]
+}

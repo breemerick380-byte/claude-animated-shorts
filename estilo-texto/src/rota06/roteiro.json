@@ -1,0 +1,13 @@
+{
+ "_ajuda": "Estilo C (minimalista preto). Palavra com | = 'o que aparece|o que a voz fala'; _ junta palavras.",
+ "frases": [
+  {"cena": "c1", "t": "Dezembro. Seu filho te mostra o brinquedo que ele quer… e você sorri. E responde: “vamos ver”."},
+  {"cena": "c2", "t": "Mas por dentro, você já tá fazendo conta. O 13º|décimo_terceiro ainda nem caiu… e já tem dono."},
+  {"cena": "c3", "t": "O presente. A ceia. A fatura do cartão. E janeiro chegando com material escolar, uniforme, as contas de sempre…"},
+  {"cena": "c4", "t": "E você carrega isso calado. Ninguém em casa sabe o peso que você tá segurando."},
+  {"cena": "c5", "t": "Não é falta de amor. É falta de plano. E dá pra resolver hoje, em três passos."},
+  {"cena": "c6", "t": "Um: antes de gastar, separa a parte de janeiro. Dois: dá um teto pro Natal, e respeita. Três: senta com seu filho e conta a verdade, do tamanho dele."},
+  {"cena": "c6", "t": "Ele não precisa do presente mais caro. Ele precisa de você em paz."},
+  {"cena": "c7", "t": "Tem um material grátis no link da bio pra te ajudar a montar esse plano. Clica lá e pega o seu. E manda esse vídeo pra um pai que tá segurando tudo sozinho."}
+ ]
+}
