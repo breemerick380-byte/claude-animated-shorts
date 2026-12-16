@@ -54,6 +54,9 @@ Reel do @jota.videos ("POV: Talvez o Claude roube meu emprego…", propaganda da
 - A legenda fixa em cima é um meme (POV). A narração é rápida, tipo locutor de oferta. No fim aparece a marca.
 - Como usar: (1) fazer em código um quarto escuro com monitor em perspectiva e a nossa animação dentro, ou (2) você filmar o seu monitor rodando o nosso vídeo.
 
+### Estilo L (referência 4, 16/12): historinha 3D com bonecos tipo filme de animação
+Curta de ~25–35 s com bonecos 3D, cada personagem com sua voz e a boca mexendo, legenda curta no meio da tela, conflito (alguém humilhado) → virada (o metido é desmascarado) → coração. Cenas geradas no Gemini (Veo) pelo dono; eu monto. Roteiro modelo: `roteiros/08-cartao-recusado-3d.md`.
+
 ### Vídeos feitos
 | # | Tema | Estilo |
 |---|---|---|
