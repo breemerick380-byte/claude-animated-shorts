@@ -57,6 +57,9 @@ Reel do @jota.videos ("POV: Talvez o Claude roube meu emprego…", propaganda da
 ### Estilo L (referência 4, 16/12): historinha 3D com bonecos tipo filme de animação
 Curta de ~25–35 s com bonecos 3D, cada personagem com sua voz e a boca mexendo, legenda curta no meio da tela, conflito (alguém humilhado) → virada (o metido é desmascarado) → coração. Cenas geradas no Gemini (Veo) pelo dono; eu monto. Roteiro modelo: `roteiros/08-cartao-recusado-3d.md`.
 
+### Estilo M (16/12): historinha desenhada com volume (feita aqui, grátis)
+Mercado à noite, bonecos com sombra e brilho (cara de 3D), câmera que chega perto, falas em balões, sem narração. Peças: `estilo-texto/src/rota/boneco3d.tsx` e `estilo-texto/src/rota08/`.
+
 ### Vídeos feitos
 | # | Tema | Estilo |
 |---|---|---|
@@ -67,6 +70,7 @@ Curta de ~25–35 s com bonecos 3D, cada personagem com sua voz e a boca mexendo
 | 05 | Pague você primeiro | B |
 | 06 | O pai que faz conta calado (Natal/13º) | C |
 | 07 | "Pai, por que a gente nunca pode?" | E |
+| 08 | "O cartão não passou" (historinha) | M |
 
 ## Regra: os 7 primeiros vídeos só ajudam, sem vender nada
 

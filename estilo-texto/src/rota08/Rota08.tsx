@@ -7,63 +7,9 @@ import { Adesivo, Balao, GROSSA, INTER } from "../rota/personagens";
 import { ALICE, BIA, CAIXA, DefsVolume, FREGUES1, FREGUES2, JOAO, Pessoa, RICARDO, suave } from "../rota/boneco3d";
 
 const FPS = 30;
-export const T = {
-  gancho: [0.2, 2.6],
-  bip1: 1.5,
-  erro1: 2.2,
-  falaCaixa1: [2.5, 5.0],
-  c2: 5.2,
-  recusado1: [5.3, 6.9],
-  falaRic: [7.1, 10.3],
-  c3: 10.5,
-  cofre: 11.0,
-  falaAlice: [11.7, 14.8],
-  c4: 15.0,
-  c5: 18.6,
-  bip2: 19.5,
-  recusado2: [19.9, 21.5],
-  falaCaixa2: [21.5, 23.5],
-  c6: 23.6,
-  falaBia: [23.9, 27.0],
-  kkk: 26.9,
-  c7: 28.6,
-  frase1: 29.0,
-  frase2: 31.0,
-  moeda: 29.6,
-  cta: 33.2,
-  compartilha: 35.6,
-};
-export const DURACAO = 39;
+import { DURACAO, SONS, T } from "./linha";
 
-export const SONS = [
-  { arq: "whoosh.wav", t: 0.0, vol: 0.35 },
-  { arq: "bip.wav", t: T.bip1, vol: 0.5 },
-  { arq: "erro.wav", t: T.erro1, vol: 0.55 },
-  { arq: "pop.wav", t: T.falaCaixa1[0], vol: 0.4 },
-  { arq: "whoosh.wav", t: T.c2, vol: 0.35 },
-  { arq: "erro.wav", t: T.recusado1[0] + 0.1, vol: 0.5 },
-  { arq: "impacto.wav", t: T.falaRic[0], vol: 0.45 },
-  { arq: "whoosh.wav", t: T.c3 - 0.05, vol: 0.3 },
-  { arq: "pop.wav", t: T.cofre, vol: 0.45 },
-  { arq: "plim.wav", t: T.falaAlice[0], vol: 0.45 },
-  { arq: "whoosh.wav", t: T.c4, vol: 0.25 },
-  { arq: "whoosh.wav", t: T.c5, vol: 0.35 },
-  { arq: "bip.wav", t: T.bip2, vol: 0.5 },
-  { arq: "erro.wav", t: T.recusado2[0] + 0.1, vol: 0.55 },
-  { arq: "carimbo.wav", t: T.recusado2[0] + 0.35, vol: 0.45 },
-  { arq: "pop.wav", t: T.falaCaixa2[0], vol: 0.4 },
-  { arq: "whoosh.wav", t: T.c6, vol: 0.35 },
-  { arq: "impacto.wav", t: T.falaBia[0], vol: 0.4 },
-  ...[0, 0.3, 0.6, 0.9].map((d) => ({ arq: "pop.wav", t: T.kkk + d, vol: 0.4 })),
-  { arq: "whoosh.wav", t: T.c7, vol: 0.4 },
-  { arq: "plim.wav", t: T.moeda + 0.45, vol: 0.5 },
-  { arq: "pop.wav", t: T.frase1, vol: 0.35 },
-  { arq: "impacto.wav", t: T.frase2, vol: 0.4 },
-  { arq: "plim.wav", t: T.cta, vol: 0.55 },
-  { arq: "pop.wav", t: T.cta + 0.6, vol: 0.4 },
-  { arq: "whoosh.wav", t: T.compartilha, vol: 0.4 },
-];
-
+export { DURACAO, SONS, T };
 const entre = (t: number, [a, b]: number[]) => t >= a && t < b;
 const CHAO = 1500;
 
