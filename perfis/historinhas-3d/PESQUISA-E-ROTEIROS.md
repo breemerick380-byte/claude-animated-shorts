@@ -48,3 +48,10 @@ Para olhar depois: @kronosx (PT, Reel com 401 mil curtidas em 2 dias).
 4. (12–16 s) Um dia o menino some. A metade fica guardada. Legenda: "ATÉ QUE…"
 5. (16–22 s) Anos depois: ELE, mais velho, entra num restaurante bonito. O chef sai da cozinha: é o menino, adulto.
 6. (22–27 s) O chef coloca na mesa uma marmita igual à antiga, dividida no meio. Os dois choram e se abraçam. Legenda: "OBRIGADO".
+
+## Reel analisado: @bruno.automatiza (Dg5tnLLTNhC, 44 s, 17/12/2026)
+Não é historinha: é propaganda do **Wan 2.2** (gerador de vídeo grátis e aberto da Alibaba), dizendo que substitui o Higgsfield.
+- É verdade que é grátis, mas **precisa de um computador com placa de vídeo forte** (tipo RTX 4090, que custa mais de R$ 10 mil). Num notebook comum não roda, ou leva horas por cena. Esta máquina na nuvem também não tem placa de vídeo.
+- O "Claude de diretor" é só o Claude escrevendo o pedido de cada cena, que é o que já fazemos.
+- A qualidade e o personagem igual entre as cenas ficam abaixo dos pagos (Kling, Veo, Seedance). O próprio vidIQ já tem o Wan como opção ("HappyWan").
+- O que vale copiar dele é o **jeito do vídeo**: objetos 3D numa sala escura, legenda de 1 a 2 palavras e "comenta a palavra que eu te mando".
