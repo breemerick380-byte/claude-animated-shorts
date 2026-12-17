@@ -9,6 +9,7 @@ import { Rota05, DURACAO as DURACAO_R05 } from "./rota05/Rota05";
 import { Rota06, DURACAO as DURACAO_R06 } from "./rota06/Rota06";
 import { Rota07, DURACAO as DURACAO_R07 } from "./rota07/Rota07";
 import { Rota08, DURACAO as DURACAO_R08 } from "./rota08/Rota08";
+import { PreviaPersonagem, DURACAO as DURACAO_PREVIA } from "./personagem/PreviaPersonagem";
 import { FrutasShort, DURACAO as DURACAO_FRUTAS } from "./frutas/FrutasShort";
 import { Rota08b, DURACAO as DURACAO_R08B } from "./rota08b/Rota08b";
 import { Connect02, DURACAO as DURACAO_C02 } from "./connect02/Connect02";
@@ -127,6 +128,14 @@ export const RemotionRoot: React.FC = () => {
         id="FrutasShort"
         component={FrutasShort}
         durationInFrames={Math.round(DURACAO_FRUTAS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PreviaPersonagem"
+        component={PreviaPersonagem}
+        durationInFrames={Math.round(DURACAO_PREVIA * 30)}
         fps={30}
         width={1080}
         height={1920}
