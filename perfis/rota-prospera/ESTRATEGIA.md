@@ -26,6 +26,8 @@
 4. **Ir na dor, nunca genérico (10/12).** Não é só finanças: entra história de família e de filho (pai que segura o peso calado, não conseguir dar as coisas pro filho, culpa, Natal/13º, briga em casa). O vídeo só para a pessoa se ela se ver nele. Os vídeos futuros vão levar a pessoa a clicar no link, comentar e querer os nossos materiais.
 5. **Vídeos 06 e 07:** sem palavra-chave pra comentar e sem venda. No final a voz manda **clicar no link da bio e pegar o material grátis** (já tem um material grátis lá) e pede pra compartilhar.
 
+6. **Com o Higgsfield assinado (pedido do dono, 17/12):** os vídeos passam a ser **animação 3D de verdade, igual à referência 5** (`referencias/reel-referencia-5.mp4`): personagens se mexendo e falando, cenas de filme, história com virada, legenda grande palavra por palavra no meio da tela, música e efeitos. **Não** fazer boneco parado reagindo em vídeo de texto. O personagem do dono está em `marca/personagem/` (ficha com a descrição para colar em toda cena).
+
 ### Banco de estilos (o que dá para fazer em código, sem filmar)
 
 | # | Estilo | Inspiração / prova no nicho | Já feito em |
