@@ -4,3 +4,4 @@ referencias/*.mov
 # Local secrets written by `elevenlabs onboard`
 /.env
 /rota08-trab/
+/frutas/trab/
