@@ -5,8 +5,8 @@ TRAB = "pescaria/trab"; subprocess.run(["mkdir","-p",TRAB])
 PAL = json.load(open(sys.argv[1]))
 SEG = [(0.5,4.15),(5.55,7.6),(8.45,9.5),(10.4,11.85),(13.3,20.15)]
 # correções de texto (o que o Whisper ouviu errado)
-CORR = {"pescareira":"pescaria", "para":"pra", "Barrella.":"Barrela.", "Barrella":"Barrela"}
-GRUPOS = [3,3,3,3,3,3,2,3,3,2,3,3,4]  # palavras por legenda
+CORR = {"pescareira":"pescaria", "para":"pra", "Barrella.":"Barrela.", "Barrella":"Barrela", "Menor":"Menor,"}
+GRUPOS = [2,2,2,3,3,3,2,3,3,2,2,3,4,3,4]  # palavras por legenda
 def novo(t):
     acc=0
     for a,b in SEG:
