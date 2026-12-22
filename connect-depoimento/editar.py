@@ -89,7 +89,7 @@ subprocess.run(["ffmpeg","-v","error","-y","-i",ENT,"-filter_complex",";".join(f
 cortes = []; acc = 0
 for a,b,_ in SEG: cortes.append(acc); acc += b-a
 sons = [{"arq":"pop.wav","t":0.0,"vol":0.35},{"arq":"pop.wav","t":0.25,"vol":0.3}]
-sons += [{"arq":"whoosh.wav","t":max(0,c-0.12),"vol":0.18} for c in cortes[1:]]
+# (sem barulho nas trocas de cena: o dono não gostou)
 sons += [{"arq":"plim.wav","t":novo(26.45),"vol":0.35},{"arq":"impacto.wav","t":f0,"vol":0.55},{"arq":"pop.wav","t":f0+0.45,"vol":0.35}]
 json.dump({"duracao":round(DUR,2),"sons":sons},open(f"{TRAB}/sons.json","w"),indent=1)
 subprocess.run(["python3","connect-01/mixar_audio.py",f"{TRAB}/voz.wav",f"{TRAB}/sons.json","estilo-texto/public/sfx",f"{TRAB}/audio.wav"],check=True)
