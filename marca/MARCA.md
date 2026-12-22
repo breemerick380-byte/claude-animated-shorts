@@ -16,3 +16,13 @@
 - Primeiro uso: Connect 01 (teste no plano grátis; para anúncio, gerar de novo no plano pago, que libera uso comercial).
 - Ritmo: rápido, tom de vendedor animado. Usar "..." para pausas e MAIÚSCULAS para ênfase no roteiro.
 - Mistura de som: voz na frente; música baixa que abaixa quando há voz; efeitos altos (ver `connect-01/mixar_audio.py`).
+
+## Edição de vídeos gravados da loja (aprovado em 22/12/2026)
+- **Usar o estilo do `finalizados/connect-depoimento-anderson.mp4`:**
+  - cores naturais e claras;
+  - título de abertura em caixa vermelha e preta;
+  - legenda grande com a palavra falada em vermelho;
+  - nome do cliente;
+  - zoom nos cortes;
+  - final com o logo.
+- **REPROVADO: não usar de novo** o estilo "cinema" (imagem escura, flash laranja, palavras gigantes, legenda pequena). O dono achou feio (versão `connect-depoimento-anderson-cinema.mp4`).
